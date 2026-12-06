@@ -6,7 +6,7 @@ export interface SkillCategory {
 export const skillCategories: SkillCategory[] = [
   {
     title: "Frontend Development",
-    skills: ["React", "Next.js", "Tailwind CSS", "Vite", "React Router", "TanStack Query"],
+    skills: ["React", "Next.js", "JavaScript", "Tailwind CSS", "Vite", "React Router", "TanStack Query"],
   },
   {
     title: "Backend Development",
@@ -14,10 +14,10 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "Databases",
-    skills: ["PostgreSQL", "TypeORM"],
+    skills: ["PostgreSQL", "MongoDB", "TypeORM"],
   },
   {
     title: "DevOps & Systems",
-    skills: ["Docker", "CI/CD", "GitHub Actions", "Git", "Azure", "Render"],
+    skills: ["Docker", "CI/CD", "GitHub Actions", "Git", "Linux", "Azure", "AWS", "Render"],
   },
 ];
