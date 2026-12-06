@@ -36,11 +36,4 @@ export const projects: Project[] = [
     tag: "Graduation Project",
     kind: "live",
   },
-  {
-    name: "Gen-Learn",
-    description:
-      "An open-source GitHub organization dedicated to collaborative learning and knowledge sharing in software development.",
-    url: "https://github.com/Gen-Learn",
-    tag: "Organization",
-  },
 ];

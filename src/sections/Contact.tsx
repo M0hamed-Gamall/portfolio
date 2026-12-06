@@ -1,6 +1,6 @@
 import Section from "../components/Section";
 import { personalInfo } from "../data/personal";
-import { EmailIcon, GithubIcon, LinkedInIcon, CodeforcesIcon, ExternalLinkIcon } from "../components/icons";
+import { EmailIcon, PhoneIcon, GithubIcon, LinkedInIcon, CodeforcesIcon, ExternalLinkIcon } from "../components/icons";
 
 const contactLinks = [
   {
@@ -8,6 +8,13 @@ const contactLinks = [
     value: personalInfo.email,
     href: `mailto:${personalInfo.email}`,
     icon: EmailIcon,
+    external: false,
+  },
+  {
+    label: "Phone",
+    value: personalInfo.phoneDisplay,
+    href: `tel:${personalInfo.phone}`,
+    icon: PhoneIcon,
     external: false,
   },
   {
@@ -50,7 +57,7 @@ export default function Contact() {
           </p>
 
           <div className="grid sm:grid-cols-2 gap-4">
-            {contactLinks.map((link) => {
+            {contactLinks.map((link, index) => {
               const Icon = link.icon;
               return (
                 <a
@@ -58,7 +65,9 @@ export default function Contact() {
                   href={link.href}
                   target={link.external ? "_blank" : undefined}
                   rel={link.external ? "noopener noreferrer" : undefined}
-                  className="group flex items-center gap-4 bg-bg-card border border-border rounded-lg p-4 hover:border-border-hover transition-colors"
+                  className={`group flex items-center gap-4 bg-bg-card border border-border rounded-lg p-4 hover:border-border-hover transition-colors${
+                    index === contactLinks.length - 1 && contactLinks.length % 2 === 1 ? " sm:col-span-2" : ""
+                  }`}
                 >
                   <div className="p-2.5 bg-accent/10 rounded-md shrink-0">
                     <Icon className="w-5 h-5 text-accent" />
