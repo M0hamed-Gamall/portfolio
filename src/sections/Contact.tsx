@@ -44,8 +44,8 @@ export default function Contact() {
 
         <div className="max-w-2xl">
           <p className="text-text-secondary text-lg leading-relaxed mb-8">
-            I'm open to Backend Internship and Junior Backend Developer
-            opportunities. Feel free to reach out through any of the channels
+            I'm open to Software Engineer opportunities, including junior and
+            internship roles. Feel free to reach out through any of the channels
             below.
           </p>
 

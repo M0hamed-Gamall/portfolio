@@ -1,6 +1,6 @@
-# Mohamed Gamal | Backend Developer Portfolio
+# Mohamed Gamal | Software Engineer Portfolio
 
-A modern, responsive personal portfolio website for Mohamed Gamal, a Backend Developer and Computer & Control Systems Engineering graduate from Mansoura University.
+A modern, responsive personal portfolio website for Mohamed Gamal, a Software Engineer and Computer & Control Systems Engineering graduate from Mansoura University.
 
 ## 🌐 Live Portfolio
 

@@ -31,9 +31,17 @@ export default function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-text-muted hover:text-accent transition-colors p-1"
-                  aria-label={`${project.name} on GitHub`}
+                  aria-label={
+                    project.kind === "live"
+                      ? `${project.name} live site`
+                      : `${project.name} on GitHub`
+                  }
                 >
-                  <GithubIcon className="w-5 h-5" />
+                  {project.kind === "live" ? (
+                    <ExternalLinkIcon className="w-5 h-5" />
+                  ) : (
+                    <GithubIcon className="w-5 h-5" />
+                  )}
                 </a>
               </div>
 
@@ -60,7 +68,7 @@ export default function Projects() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm text-accent hover:underline mt-auto"
               >
-                View on GitHub
+                {project.kind === "live" ? "View live site" : "View on GitHub"}
                 <ExternalLinkIcon className="w-3.5 h-3.5" />
               </a>
             </div>

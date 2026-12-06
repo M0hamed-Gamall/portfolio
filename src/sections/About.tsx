@@ -14,21 +14,22 @@ export default function About() {
         <div className="grid md:grid-cols-5 gap-12">
           <div className="md:col-span-3 space-y-5 text-text-secondary leading-relaxed">
             <p>
-              I'm a Backend Developer and a Computer & Control Systems Engineering
+              I'm a Software Engineer and a Computer & Control Systems Engineering
               graduate from the Faculty of Engineering, Mansoura University. I'm
-              passionate about building robust, scalable server-side applications
-              and APIs that solve real problems.
+              passionate about building robust, scalable web applications and
+              APIs that solve real problems.
             </p>
             <p>
               My core technologies include Node.js, Express.js, and NestJS for
-              building RESTful services, with TypeScript as my language of choice
-              for writing clean, maintainable code. I work with PostgreSQL and
-              MongoDB for data persistence, and I'm comfortable with Docker,
-              Git, Linux, and AWS for deployment and infrastructure.
+              building RESTful services and Next.js for the front end, with
+              TypeScript as my language of choice for writing clean, maintainable
+              code. I work with PostgreSQL and MongoDB for data persistence, and
+              I'm comfortable with Docker, GitHub Actions, Git, Linux, Azure, and
+              AWS for deployment and infrastructure.
             </p>
             <p>
-              I'm currently seeking Backend Internship and Junior Backend
-              Developer opportunities where I can contribute to meaningful
+              I'm currently seeking Software Engineer opportunities, including
+              junior and internship roles, where I can contribute to meaningful
               projects and continue growing as an engineer.
             </p>
           </div>
