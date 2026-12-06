@@ -27,11 +27,6 @@ export default function About() {
               I'm comfortable with Docker, GitHub Actions, Git, Linux, Azure, and
               AWS for deployment and infrastructure.
             </p>
-            <p>
-              I'm currently seeking Software Engineer opportunities, including
-              junior and internship roles, where I can contribute to meaningful
-              projects and continue growing as an engineer.
-            </p>
           </div>
 
           <div className="md:col-span-2 space-y-4">
