@@ -1,8 +1,8 @@
 import Section from "../components/Section";
 import { skillCategories } from "../data/skills";
-import { ServerIcon, DatabaseIcon, CloudIcon } from "../components/icons";
+import { CodeIcon, ServerIcon, DatabaseIcon, CloudIcon } from "../components/icons";
 
-const categoryIcons = [ServerIcon, DatabaseIcon, CloudIcon];
+const categoryIcons = [CodeIcon, ServerIcon, DatabaseIcon, CloudIcon];
 
 export default function Skills() {
   return (
@@ -13,7 +13,7 @@ export default function Skills() {
         </h2>
         <div className="w-12 h-0.5 bg-accent mb-8" />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 gap-6">
           {skillCategories.map((category, i) => {
             const Icon = categoryIcons[i];
             return (

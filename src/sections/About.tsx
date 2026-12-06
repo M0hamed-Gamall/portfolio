@@ -21,11 +21,11 @@ export default function About() {
             </p>
             <p>
               My core technologies include Node.js, Express.js, and NestJS for
-              building RESTful services and Next.js for the front end, with
-              TypeScript as my language of choice for writing clean, maintainable
-              code. I work with PostgreSQL and MongoDB for data persistence, and
-              I'm comfortable with Docker, GitHub Actions, Git, Linux, Azure, and
-              AWS for deployment and infrastructure.
+              building RESTful services, and React and Next.js for the front end,
+              with TypeScript as my language of choice for writing clean,
+              maintainable code. I work with PostgreSQL for data persistence, and
+              I'm comfortable with Docker, GitHub Actions, Git, and Azure for
+              deployment and infrastructure.
             </p>
           </div>
 
