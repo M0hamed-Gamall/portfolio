@@ -7,7 +7,7 @@ export default function Projects() {
     <Section id="projects">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-2xl sm:text-3xl font-bold mb-2">
-          Projects & <span className="text-accent">Organizations</span>
+          <span className="text-accent">Projects</span>
         </h2>
         <div className="w-12 h-0.5 bg-accent mb-8" />
 
