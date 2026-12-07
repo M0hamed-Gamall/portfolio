@@ -6,7 +6,7 @@ export interface SkillCategory {
 export const skillCategories: SkillCategory[] = [
   {
     title: "Frontend Development",
-    skills: ["React", "Next.js", "JavaScript", "Tailwind CSS", "Vite", "React Router", "TanStack Query"],
+    skills: ["React", "Next.js", "JavaScript", "CSS", "HTML"],
   },
   {
     title: "Backend Development",
