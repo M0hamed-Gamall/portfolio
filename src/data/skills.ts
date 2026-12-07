@@ -18,6 +18,6 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: "DevOps & Systems",
-    skills: ["Docker", "CI/CD", "GitHub Actions", "Git", "Linux", "Azure", "AWS", "Render"],
+    skills: ["Docker", "CI/CD", "GitHub Actions", "Git", "Linux", "Azure", "AWS"],
   },
 ];
