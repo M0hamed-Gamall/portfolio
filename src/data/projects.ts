@@ -36,4 +36,13 @@ export const projects: Project[] = [
     tag: "Graduation Project",
     kind: "live",
   },
+  {
+    name: "AI Agent Office",
+    description:
+      "A small browser-based virtual office where four AI agents (Manager, Researcher, Writer and Reviewer) each have a role and a desk, and work through a task together while you watch. Progress streams live over server-sent events, a human approval step sits before any action, and a budget guard caps model spend. Written in TypeScript on Node.",
+    url: "https://github.com/M0hamed-Gamall/ai-agent-office",
+    technologies: ["TypeScript", "Node.js", "Server-Sent Events", "LLM APIs"],
+    tag: "AI Project",
+    kind: "github",
+  },
 ];
